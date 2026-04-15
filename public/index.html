@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SCHOOL</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body class="body">
+  <div class="wrapper">
+    <!-- Header -->
+    <div class="header">
+      <div class="headerTitle">SCHOOL V1.0</div>
+      <button class="addBtn" onclick="openModal()">+</button>
+    </div>
+
+    <div class="sectionLabel">STUDENTS</div>
+    <!-- Card with table -->
+    <div class="card">
+      <div class="tableWrapper">
+        <table class="table">
+          <thead class="theadRow">
+            <tr>
+              <th class="th" style="width:40px; text-align:center">#</th>
+              <th class="th">ID No</th>
+              <th class="th">Last Name</th>
+              <th class="th">First Name</th>
+              <th class="th">Course</th>
+              <th class="th" style="text-align:center">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+      <div class="tableFooter" id="tableFooter">Showing 0 students</div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="overlay" id="modal" style="display:none">
+    <div class="modal">
+      <div class="modalHeader">
+        <div class="modalTitle" id="modalTitle">Add Student</div>
+        <button class="closeBtn" onclick="closeModal()">×</button>
+      </div>
+      <div class="modalBody">
+        <div class="formGroup">
+          <label class="label">ID No</label>
+          <input type="text" class="input" id="idno">
+        </div>
+        <div class="formGroup">
+          <label class="label">Last Name</label>
+          <input type="text" class="input" id="lastname">
+        </div>
+        <div class="formGroup">
+          <label class="label">First Name</label>
+          <input type="text" class="input" id="firstname">
+        </div>
+        <div class="formGroup">
+          <label class="label">Course</label>
+          <input type="text" class="input" id="course">
+        </div>
+        <div class="formGroup">
+            <label class="label">Level</label>
+            <input type="text" class="input" id="level">
+        </div>
+      </div>
+      <div class="modalFooter">
+        <button class="cancelBtn" onclick="closeModal()">Cancel</button>
+        <button class="submitBtn" onclick="submitStudent()">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
